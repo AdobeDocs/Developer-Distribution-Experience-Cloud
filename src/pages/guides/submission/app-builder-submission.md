@@ -112,7 +112,7 @@ No issues were found. You can continue.
 
 - Passed with warning
 
-The scan found issues that aren't critical. Click “Security Check Report (PDF)” to download the file and review the flagged issues. Adobe recommends fixing these issues before you submit, but you can submit without providing a reason.
+The scan found issues that aren't critical. Click “Security Check Report (PDF)” to download the file and review the flagged issues. Adobe recommends fixing these issues before you submit, but you can submit the package without fixing them as well.
 
 ![Security check: passed with warning](../../images/passed%20with%20warning.png)
 
