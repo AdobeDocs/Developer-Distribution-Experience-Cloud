@@ -94,13 +94,9 @@ App Builder requires a package to be uploaded and validated before the developer
 
 Once the app has been built, tested, and packaged (using App Builder in the Adobe Developer Distribution portal), the package can be uploaded by dragging and dropping the package on the “Version Details” tag or by clicking “Select a file”. Upon successful upload of a file, validations are performed to confirm that all the details of the package are in the required format, and the files are the right size and type. A security check also scans the package for malware and known vulnerabilities.
 
-The developer can keep adding more information related to the version (such as optional products that their app supports and release notes) while the scans are performed. The “Package download” checkbox lets developers opt to allow users to download the package once they have acquired it from the marketplace.
+### Security Check
 
-![Screenshot of the Version Details page while validations are running on the uploaded package](../../images/AppBuilder_Submission_15.png)
-
-Security Check
-
-Every uploaded package is scanned for malware and known vulnerabilities. The result appears in the “Security check” field on the version details page. The scan usually takes under 2 minutes, depending on the size of the package. The developer can keep adding more information related to the version (such as optional products that their app supports and release notes) while the scans are performed, but they can't submit until the scan finishes.
+Every uploaded package is scanned for malware and known vulnerabilities. The result appears in the “Security check” field on the version details page. The scan usually takes under 2 minutes, depending on the size of the package. The developer can't submit until the scan finishes.
 
 The check ends in one of the following results.
 
@@ -132,6 +128,10 @@ You can't submit while this field is empty. Critical issues must be resolved or 
 Note
 
 Providing a reason does not guarantee approval. Your package could still be rejected if it does not meet Adobe’s security standards.
+
+The developer can keep adding more information related to the version (such as optional products that their app supports and release notes) while the scans are performed. The “Package download” checkbox lets developers opt to allow users to download the package once they have acquired it from the marketplace.
+
+![Screenshot of the Version Details page while validations are running on the uploaded package](../../images/AppBuilder_Submission_15.png)
 
 When all the mandatory listing and version level details have been added, and the version package has passed the scans, the Preview and submit button will be enabled. Clicking the button will open the submission modal. The modal also gives the developer the option to preview the listing or view their public profile.
 
