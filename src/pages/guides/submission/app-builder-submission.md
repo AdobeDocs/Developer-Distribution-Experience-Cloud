@@ -100,7 +100,7 @@ The developer can keep adding more information related to the version (such as o
 
 Security Check
 
-Every uploaded package is scanned for malware and known vulnerabilities. The result appears in the “Security check” field on the version details page. The scan usually takes under 2 minutes, depending on the size of your package. The developer can keep adding more information related to the version (such as optional products that their app supports and release notes) while the scans are performed, but they can't submit until the scan finishes.
+Every uploaded package is scanned for malware and known vulnerabilities. The result appears in the “Security check” field on the version details page. The scan usually takes under 2 minutes, depending on the size of the package. The developer can keep adding more information related to the version (such as optional products that their app supports and release notes) while the scans are performed, but they can't submit until the scan finishes.
 
 The check ends in one of the following results.
 
