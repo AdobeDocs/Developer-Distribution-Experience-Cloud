@@ -92,13 +92,48 @@ App Builder requires a package to be uploaded and validated before the developer
 
 ![Screenshot of the home page with links to three plugins](../../images/AppBuilder_Submission_9.png)
 
-Once the app has been built, tested, and packaged (using App Builder in the Adobe Developer Distribution portal), the package can be uploaded by dragging and dropping the package on the “Version Details” tag or by clicking “Select a file”. Upon successful upload of a file, scans and validations are performed to confirm that all the details of the package are in the required format, and the files are the right size and type.
+Once the app has been built, tested, and packaged (using App Builder in the Adobe Developer Distribution portal), the package can be uploaded by dragging and dropping the package on the “Version Details” tag or by clicking “Select a file”. Upon successful upload of a file, validations are performed to confirm that all the details of the package are in the required format, and the files are the right size and type. A security check also scans the package for malware and known vulnerabilities.
 
-The developer can keep adding more information related to the version (such as optional products that their app supports and release notes) while the validations are performed. The “Package download” checkbox lets developers opt to allow users to download the package once they have acquired it from the marketplace.
+### Security Check
+
+Every uploaded package is scanned for malware and known vulnerabilities. The result appears in the “Security check” field on the version details page. The scan usually takes under 2 minutes, depending on the size of the package. The developer can't submit until the scan finishes.
+
+The check ends in one of the following results.
+
+- Passed
+
+No issues were found. You can continue.
+
+![Security check: passed](../../images/passed.png)
+
+- Passed with warning
+
+The scan found issues that aren't critical. Click “Security Check Report (PDF)” to download the file and review the flagged issues. Adobe recommends fixing these issues before you submit, but you can submit the package without fixing them as well.
+
+![Security check: passed with warning](../../images/passed%20with%20warning.png)
+
+- Failed
+
+The scan found a critical issue. Click “Security Check Report (PDF)” to download the file and review the flagged issues, then do one of the following:
+
+   - Fix the issue and re-upload a corrected package.
+   - If you believe the issue can't be fixed or was flagged incorrectly, explain why in the “Reason for flagged issues” field. Your explanation is shared with the Adobe reviewer as part of the submission.
+    
+Critical issues must be resolved or explained before Adobe approves the submission.
+
+![Security check: failed](../../images/failed.png)
+
+<InlineAlert variant="info" slots="header, text1" />
+
+Note
+
+Providing a reason does not guarantee approval. Your package could still be rejected if it does not meet Adobe’s security standards.
+
+The developer can keep adding more information related to the version (such as optional products that their app supports and release notes) while the scans are performed. The “Package download” checkbox lets developers opt to allow users to download the package once they have acquired it from the marketplace.
 
 ![Screenshot of the Version Details page while validations are running on the uploaded package](../../images/AppBuilder_Submission_15.png)
 
-When all the mandatory listing and version level details have been added, and the version package has passed the validations, the Preview and submit button will be enabled. Clicking the button will open the submission modal. The modal also gives the developer the option to preview the listing or view their public profile.
+When all the mandatory listing and version level details have been added, and the version package has passed the scans, the Preview and submit button will be enabled. Clicking the button will open the submission modal. The modal also gives the developer the option to preview the listing or view their public profile.
 
 For an initial listing, the developer can't choose what they are submitting as a new listing and its first version are always submitted together. The developer must provide a note to Adobe reviewers, mark the checkbox for Adobe brand guidelines, and acknowledge that submitting for review will permanently delete any test deployment environments, in order for the Submit listing button to be enabled.
 
