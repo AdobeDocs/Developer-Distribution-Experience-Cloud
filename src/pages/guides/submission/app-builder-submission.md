@@ -119,7 +119,7 @@ The scan found a critical issue. Click “Security Check Report (PDF)” to down
     - Fix the issue and re-upload a corrected package.
     - If you believe the issue can't be fixed or was flagged incorrectly, explain why in the “Reason for flagged issues” field. Your explanation is shared with the Adobe reviewer as part of the submission. 
     
-You can't submit while this field is empty. Critical issues must be resolved or explained before Adobe approves the submission.
+Critical issues must be resolved or explained before Adobe approves the submission.
 
 ![Security check: failed](../../images/failed.png)
 
