@@ -116,8 +116,8 @@ The scan found issues that aren't critical. Click “Security Check Report (PDF)
 
 The scan found a critical issue. Click “Security Check Report (PDF)” to download the file and review the flagged issues, then do one of the following:
 
-    - Fix the issue and re-upload a corrected package.
-    - If you believe the issue can't be fixed or was flagged incorrectly, explain why in the “Reason for flagged issues” field. Your explanation is shared with the Adobe reviewer as part of the submission. 
+   - Fix the issue and re-upload a corrected package.
+   - If you believe the issue can't be fixed or was flagged incorrectly, explain why in the “Reason for flagged issues” field. Your explanation is shared with the Adobe reviewer as part of the submission.
     
 Critical issues must be resolved or explained before Adobe approves the submission.
 
